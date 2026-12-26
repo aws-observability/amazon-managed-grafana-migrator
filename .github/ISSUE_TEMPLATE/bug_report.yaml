@@ -40,7 +40,7 @@ body:
       options:
         - label: I have a valid [AWS CLI session](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html).
           required: true
-        - label: I'm using an IAM role with [the necessary permissions](../../README).
+        - label: I'm using an IAM role with [the necessary permissions](https://github.com/aws-observability/amazon-managed-grafana-migrator/blob/main/README.md).
           required: true
         - label: If migrating from a Grafana server, I used an active API key with ADMIN permissions.
           required: true
